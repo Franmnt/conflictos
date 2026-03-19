@@ -1,3 +1,3 @@
 public class Archivo {
-    private String g;
+    public String g;
 }
