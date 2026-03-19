@@ -1,3 +1,7 @@
 public class Archivo {
-    public String g;
+
+
+
+    protected String g;
+
 }
